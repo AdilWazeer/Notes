@@ -1807,6 +1807,26 @@
             "id": "e38e9047e4acaa45",
             "type": "leaf",
             "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "c12c8998a331b193",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "c4d3ccfff24eb4f1",
+            "type": "leaf",
+            "state": {
               "type": "graph-analysis",
               "state": {},
               "icon": "GA-ICON",
@@ -1814,7 +1834,7 @@
             }
           },
           {
-            "id": "c12c8998a331b193",
+            "id": "d6cbcf77f5207cd6",
             "type": "leaf",
             "state": {
               "type": "Saved Queries View",
@@ -1824,7 +1844,7 @@
             }
           }
         ],
-        "currentTab": 163
+        "currentTab": 165
       }
     ],
     "direction": "horizontal",
@@ -1850,7 +1870,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c12c8998a331b193",
+  "active": "d6cbcf77f5207cd6",
   "lastOpenFiles": [
     "Algorithms/ProgrammingPatterns/Tree_algorithms.md",
     "Algorithms/ProgrammingPatterns/Untitled.base",
